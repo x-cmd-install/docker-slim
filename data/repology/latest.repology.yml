@@ -1,3 +1,39 @@
+- repo: wakemeops
+  subrepo: devops
+  binname: docker-slim
+  visiblename: docker-slim
+  version: 1.40.7
+  origversion: 1.40.7-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: docker-slim
+  visiblename: docker-slim
+  version: 1.40.6
+  origversion: 1.40.6-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: docker-slim
+  visiblename: docker-slim
+  version: 1.40.5
+  origversion: 1.40.5-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: docker-slim
+  visiblename: docker-slim
+  version: 1.40.4
+  origversion: 1.40.4-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: aur
   srcname: docker-slim
   binname: docker-slim
@@ -70,7 +106,27 @@
     - marius@yeai.de
   licenses:
     - Apache-2.0
+- repo: wakemeops
+  subrepo: devops
+  binname: docker-slim
+  visiblename: docker-slim
+  version: 1.40.2
+  origversion: 1.40.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: nix_stable_26_05
+  srcname: docker-slim
+  visiblename: docker-slim
+  version: 1.40.11
+  origversion: null
+  status: outdated
+  summary: Minify and secure Docker containers
+  maintainers:
+    - marius@yeai.de
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
   srcname: docker-slim
   visiblename: docker-slim
   version: 1.40.11
@@ -132,53 +188,8 @@
   subrepo: devops
   binname: docker-slim
   visiblename: docker-slim
-  version: 1.40.7
-  origversion: 1.40.7-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: docker-slim
-  visiblename: docker-slim
-  version: 1.40.6
-  origversion: 1.40.6-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: docker-slim
-  visiblename: docker-slim
-  version: 1.40.5
-  origversion: 1.40.5-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: docker-slim
-  visiblename: docker-slim
-  version: 1.40.4
-  origversion: 1.40.4-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: docker-slim
-  visiblename: docker-slim
   version: 1.40.3
   origversion: 1.40.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: docker-slim
-  visiblename: docker-slim
-  version: 1.40.2
-  origversion: 1.40.2-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
